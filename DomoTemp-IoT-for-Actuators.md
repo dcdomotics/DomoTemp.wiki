@@ -11,7 +11,7 @@ The DomoTemp IoT Protocol is open source. it uses the HTTP system to communicate
 
 Whenever DomoTemp intends to switch on or off a remote actuator, it executes the HTTP request to this URL:
 
-http: // device_ip / domotemp? s = 1
+`http: // device_ip / domotemp? s = 1`
 
 parameter 's' indicates the status to be set
 
